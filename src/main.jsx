@@ -1,0 +1,14 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import App from '@/App';
+import '@/index.css';
+import '@/shared/styles/branding.css';
+import '@/shared/styles/branding-overrides.css';
+import '@/shared/styles/tree-logo-size.css';
+import '@/shared/styles/auth-simple-heading.css';
+import '@/shared/styles/auth-clean-mobile.css';
+import '@/shared/styles/auth-desktop-refine.css';
+import '@/shared/styles/auth-desktop-title.css';
+import '@/shared/styles/brand-wordmark-motion.css';
+ReactDOM.createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>);

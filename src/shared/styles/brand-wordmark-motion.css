@@ -1,0 +1,59 @@
+.brand-wordmark {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+  padding: 6px 0 8px;
+  overflow: visible;
+  color: transparent;
+  background: linear-gradient(105deg, #2c2746 0%, #4a3f70 34%, #9c80d4 49%, #4a3f70 63%, #2c2746 100%);
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 7px 12px rgba(103, 81, 163, .16));
+  animation: wordmark-shimmer 5s ease-in-out infinite, wordmark-breathe 3.6s ease-in-out infinite;
+}
+
+.sidebar .brand-wordmark {
+  align-self: center;
+  justify-content: center;
+  margin: 4px 0 2px;
+  padding-inline: 0;
+  line-height: 1;
+}
+
+.brand-wordmark::after {
+  position: absolute;
+  top: -2px;
+  right: -23px;
+  color: #f2b65a;
+  content: '☀';
+  font: 18px/1 "DM Sans", sans-serif;
+  text-shadow: 0 0 12px rgba(242, 182, 90, .65);
+  animation: wordmark-sun 4s ease-in-out infinite;
+}
+
+.brand-wordmark:hover {
+  animation-duration: 1.9s, 1.5s;
+}
+
+@keyframes wordmark-shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes wordmark-breathe {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-2px) scale(1.018); }
+}
+
+@keyframes wordmark-sun {
+  0%, 100% { transform: rotate(0deg) scale(.92); opacity: .76; }
+  50% { transform: rotate(18deg) scale(1.12); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-wordmark,
+  .brand-wordmark::after {
+    animation: none;
+  }
+}

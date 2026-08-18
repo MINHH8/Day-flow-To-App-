@@ -1,0 +1,1 @@
+export default function AuthNotice() { return <div className="setup-notice"><strong>Chưa kết nối Supabase</strong><span>Thêm URL và Anon key vào <code>.env.local</code> để bật authentication thật.</span></div>; }
